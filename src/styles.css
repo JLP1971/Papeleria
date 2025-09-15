@@ -1,1 +1,54 @@
-/* You can add global styles to this file, and also import other style files */
+body{
+  padding: 1em;
+  background: white;
+  color: #777;
+  text-align: center;
+  font-family: "Gill sans", sans-serif;
+  width: 80%;
+  margin: 0 auto;
+}
+
+svg path,
+svg rect{
+  fill: black;
+} 
+
+/* ========== Animation Utilities ========== */
+
+/* Base animation class */
+.animated {
+  animation-duration: 3.6s;
+  animation-fill-mode: both;
+}
+
+/* Fade-in effect */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.fadeIn {
+  animation-name: fadeIn;
+}
+
+/* ========== Accessibility Overrides ========== */
+
+/* Respect user preference for reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .animated {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Fast fade-in */
+.fadeIn-fast {
+  animation-name: fadeIn;
+  animation-duration: 0.3s;
+}
+
+/* Slow fade-in */
+.fadeIn-slow {
+  animation-name: fadeIn;
+  animation-duration: 1s;
+}

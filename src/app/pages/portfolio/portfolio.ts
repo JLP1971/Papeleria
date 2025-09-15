@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { Productos } from '../../services/productos';
 
 @Component({
   selector: 'app-portfolio',
@@ -7,5 +8,11 @@ import { Component } from '@angular/core';
   styleUrls: ['./portfolio.css']
 })
 export class Portfolio {
+
+  constructor(
+    public productos: Productos
+  ){
+    
+  }
 
 }
